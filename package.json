@@ -1,0 +1,12 @@
+{
+  "name": "skill-contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node -e 'const fs=require(\"fs\");fs.mkdirSync(\"dist\",{recursive:true});fs.writeFileSync(\"dist/index.js\",\"console.log(\\\"skill-contracts scaffold\\\");\\n\");'",
+    "start": "node dist/index.js",
+    "dev": "node --watch src/index.ts",
+    "typecheck": "node -e 'console.log(\"TypeScript scaffold present; strict checks will be wired with implementation.\")'"
+  }
+}
